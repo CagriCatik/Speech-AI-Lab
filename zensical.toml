@@ -19,7 +19,7 @@ nav = [
   {"Real-time Audio Streaming" = [ {"Overview" = "12_realtime_audio_streaming/index.md"}, {"Audio streaming and latency" = "12_realtime_audio_streaming/latency_and_buffers.md"}, {"RTP, SIP, WebRTC and VoIP" = "12_realtime_audio_streaming/voip_protocols.md"} ]},
   {"Model Optimization" = [ {"Overview" = "13_model_optimization/index.md"}, {"ONNX export and validation" = "13_model_optimization/onnx_export.md"} ]},
   {"Hardware Acceleration" = [ {"Overview" = "14_hardware_acceleration/index.md"}, {"CPU and GPU runtime comparison" = "14_hardware_acceleration/cpu_gpu_matrix.md"} ]},
-  {"Evaluation and Metrics" = [ {"Overview" = "15_evaluation_and_metrics/index.md"}, {"Speech benchmark protocol" = "15_evaluation_and_metrics/speech_benchmarks.md"} ]},
+  {"Evaluation and Metrics" = [ {"Overview" = "15_evaluation_and_metrics/index.md"}, {"Speech benchmark protocol" = "15_evaluation_and_metrics/speech_benchmarks.md"}, {"Audio quality assessment" = "15_evaluation_and_metrics/audio_quality_assessment.md"} ]},
   {"Speech System Testing" = [ {"Overview" = "16_speech_system_testing/index.md"}, {"Speech regression testing" = "16_speech_system_testing/regression_harness.md"} ]},
   {"Deployment" = [ {"Overview" = "17_deployment/index.md"}, {"Local runtime configuration" = "17_deployment/local_runtime.md"}, {"Local TTS service architecture" = "17_deployment/tts_service.md"}, {"Local and cloud speech deployment" = "17_deployment/cloud_local.md"} ]},
   {"Applied Projects" = [ {"Overview" = "18_applied_projects/index.md"}, {"Reference project registry" = "18_applied_projects/moss_reference.md"} ]},

@@ -18,3 +18,10 @@ Install `python -m pip install -r requirements-notebooks.txt` and launch `jupyte
 | [Latency budget and percentiles](06_evaluation/02_latency.ipynb) | Synthetic / CI |
 | [RTP-like jitter buffer simulation](07_streaming/01_jitter_buffer.ipynb) | Synthetic / CI |
 | [Adaptive echo cancellation](07_streaming/02_nlms_echo.ipynb) | Synthetic / CI |
+| [Hard and soft clipping](08_audio_quality/01_clipping.ipynb) | Synthetic / CI |
+| [Noise and SNR estimation](08_audio_quality/02_noise_and_snr.ipynb) | Synthetic / CI |
+| [Crackle and dropout detection](08_audio_quality/03_crackle_and_dropouts.ipynb) | Synthetic / CI |
+| [Harmonic distortion and electrical hum](08_audio_quality/04_spectral_distortion.ipynb) | Synthetic / CI |
+| [Signal levels, crest factor and DC offset](08_audio_quality/05_levels_and_dc.ipynb) | Synthetic / CI |
+| [Controlled clipping benchmark](08_audio_quality/06_quality_benchmark.ipynb) | Synthetic / CI |
+| [Analyse a saved WAV recording](08_audio_quality/07_recording_diagnostics.ipynb) | Synthetic / CI |

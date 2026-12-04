@@ -24,3 +24,5 @@ The initial milestone is documentation-first. Examples, benchmarks and model ada
 ## Experimental notebooks
 
 See [the notebook laboratory](notebooks/README.md). Install `requirements-notebooks.txt` in a dedicated environment, then launch `jupyter lab`. Synthetic experiments are executed in GitHub Actions; local-model benchmarks require user-provided models and are excluded from automated execution.
+
+The [audio quality assessment chapter](docs/15_evaluation_and_metrics/audio_quality_assessment.md) covers signal defects, reference-free diagnostics and controlled validation experiments.

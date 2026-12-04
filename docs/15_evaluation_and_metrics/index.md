@@ -17,3 +17,5 @@ Status: introductory notes; detailed tutorials and experiments pending.
 ## Engineering references
 
 - [Speech benchmark protocol](speech_benchmarks.md)
+
+- [Audio quality assessment](audio_quality_assessment.md)

@@ -20,5 +20,12 @@ Install the notebook requirements and run `jupyter lab` locally. Synthetic exper
 | [Latency budget and percentiles](https://github.com/CagriCatik/Speech-AI-Lab/blob/main/notebooks/06_evaluation/02_latency.ipynb) | Synthetic experiment |
 | [RTP-like jitter buffer simulation](https://github.com/CagriCatik/Speech-AI-Lab/blob/main/notebooks/07_streaming/01_jitter_buffer.ipynb) | Synthetic experiment |
 | [Adaptive echo cancellation](https://github.com/CagriCatik/Speech-AI-Lab/blob/main/notebooks/07_streaming/02_nlms_echo.ipynb) | Synthetic experiment |
+| [Hard and soft clipping](https://github.com/CagriCatik/Speech-AI-Lab/blob/main/notebooks/08_audio_quality/01_clipping.ipynb) | Synthetic experiment |
+| [Noise and SNR estimation](https://github.com/CagriCatik/Speech-AI-Lab/blob/main/notebooks/08_audio_quality/02_noise_and_snr.ipynb) | Synthetic experiment |
+| [Crackle and dropout detection](https://github.com/CagriCatik/Speech-AI-Lab/blob/main/notebooks/08_audio_quality/03_crackle_and_dropouts.ipynb) | Synthetic experiment |
+| [Harmonic distortion and electrical hum](https://github.com/CagriCatik/Speech-AI-Lab/blob/main/notebooks/08_audio_quality/04_spectral_distortion.ipynb) | Synthetic experiment |
+| [Signal levels, crest factor and DC offset](https://github.com/CagriCatik/Speech-AI-Lab/blob/main/notebooks/08_audio_quality/05_levels_and_dc.ipynb) | Synthetic experiment |
+| [Controlled clipping benchmark](https://github.com/CagriCatik/Speech-AI-Lab/blob/main/notebooks/08_audio_quality/06_quality_benchmark.ipynb) | Synthetic experiment |
+| [Analyse a saved WAV recording](https://github.com/CagriCatik/Speech-AI-Lab/blob/main/notebooks/08_audio_quality/07_recording_diagnostics.ipynb) | Synthetic experiment |
 
 No measured model results are committed. Notebook outputs are deliberately cleared in source control.
