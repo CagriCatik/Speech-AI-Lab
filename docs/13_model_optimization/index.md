@@ -13,3 +13,7 @@ Measure cold and warm runs with fixed decoding parameters.
 Add reproducible observations with input format, software/model revision, hardware, configuration and limitations. Distinguish measured results from hypotheses.
 
 Status: introductory notes; detailed tutorials and experiments pending.
+
+## Additional studies
+
+- [ONNX export and validation](onnx_export.md)

@@ -13,3 +13,7 @@ Compare CPU and GPU using identical input, model revision and synchronised timin
 Add reproducible observations with input format, software/model revision, hardware, configuration and limitations. Distinguish measured results from hypotheses.
 
 Status: introductory notes; detailed tutorials and experiments pending.
+
+## Additional studies
+
+- [CPU and GPU runtime comparison](cpu_gpu_matrix.md)

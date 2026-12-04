@@ -17,3 +17,7 @@ Status: introductory notes; detailed tutorials and experiments pending.
 ## Engineering references
 
 - [Whisper and faster-whisper](whisper_engineering.md)
+
+## Additional studies
+
+- [ASR-assisted dataset preparation](dataset_transcription.md)

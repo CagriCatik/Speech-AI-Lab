@@ -17,3 +17,8 @@ Status: introductory notes; detailed tutorials and experiments pending.
 ## Engineering references
 
 - [Local TTS model adapters](local_tts.md)
+
+## Additional studies
+
+- [MOSS-TTS-Nano case study](moss_nano.md)
+- [Codec-based TTS fine-tuning](codec_finetuning.md)

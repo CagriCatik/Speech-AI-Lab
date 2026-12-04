@@ -17,3 +17,7 @@ Status: introductory notes; detailed tutorials and experiments pending.
 ## Engineering references
 
 - [Local runtime configuration](local_runtime.md)
+
+## Additional studies
+
+- [Local TTS service architecture](tts_service.md)

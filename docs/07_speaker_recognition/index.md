@@ -13,3 +13,7 @@ Use consented or licensed recordings to evaluate verification thresholds and dia
 Add reproducible observations with input format, software/model revision, hardware, configuration and limitations. Distinguish measured results from hypotheses.
 
 Status: introductory notes; detailed tutorials and experiments pending.
+
+## Additional studies
+
+- [Speaker identity and diarisation](speaker_tasks.md)

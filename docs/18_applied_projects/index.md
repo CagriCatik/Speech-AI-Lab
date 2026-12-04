@@ -13,3 +13,7 @@ Start with an audio analyser, then VAD, ASR and TTS benchmarks, spoken intent an
 Add reproducible observations with input format, software/model revision, hardware, configuration and limitations. Distinguish measured results from hypotheses.
 
 Status: introductory notes; detailed tutorials and experiments pending.
+
+## Additional studies
+
+- [Reference project registry](moss_reference.md)
