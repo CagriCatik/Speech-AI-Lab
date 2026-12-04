@@ -1,0 +1,25 @@
+name: Notebook experiments
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  synthetic:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -r requirements-notebooks.txt
+      - name: Execute synthetic notebooks
+        env:
+          MPLBACKEND: Agg
+        run: |
+          mkdir -p /tmp/speech-notebooks
+          find notebooks -name '*.ipynb' ! -name '*benchmark.ipynb' -print0 | while IFS= read -r -d '' notebook; do
+            jupyter nbconvert --to notebook --execute --ExecutePreprocessor.timeout=120 --output-dir=/tmp/speech-notebooks "$notebook" || exit 1
+          done

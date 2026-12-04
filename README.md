@@ -20,3 +20,7 @@ zensical serve
 Run `zensical build` to generate the static site.
 
 The initial milestone is documentation-first. Examples, benchmarks and model adapters are added incrementally; planned components are not claimed as implemented. Only public references, original examples and appropriately licensed or synthetic data belong here.
+
+## Experimental notebooks
+
+See [the notebook laboratory](notebooks/README.md). Install `requirements-notebooks.txt` in a dedicated environment, then launch `jupyter lab`. Synthetic experiments are executed in GitHub Actions; local-model benchmarks require user-provided models and are excluded from automated execution.

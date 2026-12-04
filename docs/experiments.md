@@ -1,0 +1,24 @@
+# Experimental notebook laboratory
+
+The notebooks accompany the engineering chapters with controlled experiments, plots, assertions and investigation tasks. They are hosted as Jupyter notebooks in the repository; this static site links to them rather than pretending to execute them.
+
+Install the notebook requirements and run `jupyter lab` locally. Synthetic experiments run without models or network. Model benchmarks need explicitly provisioned local weights and runtime dependencies.
+
+| Experiment | Execution |
+| --- | --- |
+| [Sampling and aliasing](https://github.com/CagriCatik/Speech-AI-Lab/blob/main/notebooks/01_audio/01_sampling_aliasing.ipynb) | Synthetic experiment |
+| [PCM quantization](https://github.com/CagriCatik/Speech-AI-Lab/blob/main/notebooks/01_audio/02_quantization.ipynb) | Synthetic experiment |
+| [STFT time-frequency resolution](https://github.com/CagriCatik/Speech-AI-Lab/blob/main/notebooks/02_dsp/01_stft.ipynb) | Synthetic experiment |
+| [Controlled noise and SNR](https://github.com/CagriCatik/Speech-AI-Lab/blob/main/notebooks/02_dsp/02_noise_snr.ipynb) | Synthetic experiment |
+| [Energy VAD calibration](https://github.com/CagriCatik/Speech-AI-Lab/blob/main/notebooks/03_vad/01_energy_calibration.ipynb) | Synthetic experiment |
+| [Endpointing and hangover](https://github.com/CagriCatik/Speech-AI-Lab/blob/main/notebooks/03_vad/02_endpointing.ipynb) | Synthetic experiment |
+| [CTC alignment paths](https://github.com/CagriCatik/Speech-AI-Lab/blob/main/notebooks/04_stt/01_ctc_paths.ipynb) | Synthetic experiment |
+| [Local Whisper decoding benchmark](https://github.com/CagriCatik/Speech-AI-Lab/blob/main/notebooks/04_stt/02_whisper_benchmark.ipynb) | Manual model run |
+| [Residual vector quantization](https://github.com/CagriCatik/Speech-AI-Lab/blob/main/notebooks/05_tts/01_rvq.ipynb) | Synthetic experiment |
+| [Piper local synthesis benchmark](https://github.com/CagriCatik/Speech-AI-Lab/blob/main/notebooks/05_tts/02_piper_benchmark.ipynb) | Manual model run |
+| [WER and CER](https://github.com/CagriCatik/Speech-AI-Lab/blob/main/notebooks/06_evaluation/01_wer_cer.ipynb) | Synthetic experiment |
+| [Latency budget and percentiles](https://github.com/CagriCatik/Speech-AI-Lab/blob/main/notebooks/06_evaluation/02_latency.ipynb) | Synthetic experiment |
+| [RTP-like jitter buffer simulation](https://github.com/CagriCatik/Speech-AI-Lab/blob/main/notebooks/07_streaming/01_jitter_buffer.ipynb) | Synthetic experiment |
+| [Adaptive echo cancellation](https://github.com/CagriCatik/Speech-AI-Lab/blob/main/notebooks/07_streaming/02_nlms_echo.ipynb) | Synthetic experiment |
+
+No measured model results are committed. Notebook outputs are deliberately cleared in source control.
