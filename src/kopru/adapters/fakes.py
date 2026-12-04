@@ -1,5 +1,7 @@
 from dataclasses import dataclass, field
+
 from kopru.domain.models import Agent, Decision, Plan, TaskState, TaskView
+
 
 @dataclass
 class FakeClock:

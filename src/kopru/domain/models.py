@@ -1,6 +1,7 @@
 from dataclasses import dataclass, field
 from enum import StrEnum
 
+
 class TaskState(StrEnum):
     WORKING = "working"
     INPUT_REQUIRED = "input-required"

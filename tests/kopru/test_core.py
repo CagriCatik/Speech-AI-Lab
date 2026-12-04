@@ -1,11 +1,13 @@
 import pytest
-from kopru.domain.models import Confirmation, TaskState, TaskView
-from kopru.conversation.machine import Conversation
+
+from kopru.adapters.fakes import FakeClient, FakeClock, FakeDirectory, RulePlanner
 from kopru.agent_kit.policy import ToolCallRequest, requires_confirmation
-from kopru.orchestrator.service import Orchestrator
-from kopru.adapters.fakes import FakeClock, FakeClient, FakeDirectory, RulePlanner
-from kopru.voice.endpointing import EndpointDetector
 from kopru.audio.contracts import AudioChunk
+from kopru.conversation.machine import Conversation
+from kopru.domain.models import Confirmation, TaskState, TaskView
+from kopru.orchestrator.service import Orchestrator
+from kopru.voice.endpointing import EndpointDetector
+
 
 def test_policy_default_deny() -> None:
     for annotations in [{}, {"readOnlyHint": True}, {"readOnlyHint": True, "destructiveHint": True}]:

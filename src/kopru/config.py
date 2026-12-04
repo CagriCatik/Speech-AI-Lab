@@ -1,8 +1,11 @@
 from pathlib import Path
 from typing import Literal
+
 import yaml
 from pydantic import BaseModel, ConfigDict, Field
+
 from kopru.domain.models import Agent, DomainPack
+
 
 class AgentConfig(BaseModel):
     model_config = ConfigDict(extra="forbid")

@@ -1,6 +1,7 @@
 from dataclasses import dataclass
 from math import isfinite
 
+
 @dataclass(frozen=True)
 class AudioFormat:
     sample_rate: int = 16000

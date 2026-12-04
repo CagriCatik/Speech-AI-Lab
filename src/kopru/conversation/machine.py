@@ -1,5 +1,6 @@
-from dataclasses import dataclass, field
 import heapq
+from dataclasses import dataclass, field
+
 from kopru.domain.models import ConversationState, Decision, TaskState, TaskView
 
 TERMINAL = frozenset({TaskState.COMPLETED, TaskState.FAILED, TaskState.CANCELED, TaskState.REJECTED})

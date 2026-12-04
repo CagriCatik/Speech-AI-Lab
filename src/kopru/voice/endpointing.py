@@ -1,5 +1,7 @@
 from dataclasses import dataclass, field
+
 from kopru.audio.contracts import AudioChunk
+
 
 @dataclass
 class EndpointDetector:

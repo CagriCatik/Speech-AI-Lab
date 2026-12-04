@@ -2,6 +2,7 @@ from kopru.conversation.machine import Conversation, parse_decision
 from kopru.domain.models import Decision, TaskState, TaskView
 from kopru.domain.ports import AgentClient, AgentDirectory, Clock, Planner
 
+
 class Orchestrator:
     def __init__(self, directory: AgentDirectory, client: AgentClient,
                  planner: Planner, clock: Clock, language: str = "en") -> None:

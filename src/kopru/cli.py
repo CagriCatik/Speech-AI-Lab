@@ -1,9 +1,11 @@
 import argparse
 import asyncio
 from pathlib import Path
+
+from kopru.adapters.fakes import FakeClient, FakeClock, FakeDirectory, RulePlanner
 from kopru.config import load_pack
-from kopru.adapters.fakes import FakeClock, FakeDirectory, FakeClient, RulePlanner
 from kopru.orchestrator.service import Orchestrator
+
 
 async def chat(pack_path: Path) -> None:
     pack = load_pack(pack_path)

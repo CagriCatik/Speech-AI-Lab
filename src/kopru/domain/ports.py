@@ -1,6 +1,8 @@
 from typing import Protocol
+
 from kopru.audio.contracts import AudioChunk
 from kopru.domain.models import Agent, Decision, Plan, TaskView
+
 
 class Clock(Protocol):
     def now(self) -> float: ...
