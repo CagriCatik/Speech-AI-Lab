@@ -1,0 +1,15 @@
+# Deployment
+
+## Engineering notes
+
+Separate model acquisition from runtime startup. Record model licences, revisions, checksums and hardware requirements. Avoid downloading large models in unit tests.
+
+## Practical investigation
+
+Verify offline startup, missing-model diagnostics and clean shutdown.
+
+## Knowledge capture
+
+Add reproducible observations with input format, software/model revision, hardware, configuration and limitations. Distinguish measured results from hypotheses.
+
+Status: introductory notes; detailed tutorials and experiments pending.
