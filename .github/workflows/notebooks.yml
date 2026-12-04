@@ -20,6 +20,6 @@ jobs:
           MPLBACKEND: Agg
         run: |
           mkdir -p /tmp/speech-notebooks
-          find notebooks -name '*.ipynb' ! -name '*benchmark.ipynb' -print0 | while IFS= read -r -d '' notebook; do
+          find notebooks -name '*.ipynb' ! -name '*benchmark.ipynb' ! -name '*_manual.ipynb' -print0 | while IFS= read -r -d '' notebook; do
             jupyter nbconvert --to notebook --execute --ExecutePreprocessor.timeout=120 --output-dir=/tmp/speech-notebooks "$notebook" || exit 1
           done

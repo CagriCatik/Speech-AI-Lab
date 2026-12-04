@@ -29,3 +29,13 @@ Install the notebook requirements and run `jupyter lab` locally. Synthetic exper
 | [Analyse a saved WAV recording](https://github.com/CagriCatik/Speech-AI-Lab/blob/main/notebooks/08_audio_quality/07_recording_diagnostics.ipynb) | Synthetic experiment |
 
 No measured model results are committed. Notebook outputs are deliberately cleared in source control.
+
+## Advanced local model experiments
+
+- [03 microphone manual](https://github.com/CagriCatik/Speech-AI-Lab/blob/main/notebooks/01_audio/03_microphone_manual.ipynb) — manual, local prerequisites required.
+- [03 silero comparison manual](https://github.com/CagriCatik/Speech-AI-Lab/blob/main/notebooks/03_vad/03_silero_comparison_manual.ipynb) — manual, local prerequisites required.
+- [03 model device matrix manual](https://github.com/CagriCatik/Speech-AI-Lab/blob/main/notebooks/04_stt/03_model_device_matrix_manual.ipynb) — manual, local prerequisites required.
+- [04 multilingual noise manual](https://github.com/CagriCatik/Speech-AI-Lab/blob/main/notebooks/04_stt/04_multilingual_noise_manual.ipynb) — manual, local prerequisites required.
+- [03 qwen3 inference manual](https://github.com/CagriCatik/Speech-AI-Lab/blob/main/notebooks/05_tts/03_qwen3_inference_manual.ipynb) — manual, local prerequisites required.
+- [04 moss backend comparison manual](https://github.com/CagriCatik/Speech-AI-Lab/blob/main/notebooks/05_tts/04_moss_backend_comparison_manual.ipynb) — manual, local prerequisites required.
+- [01 llamacpp manual](https://github.com/CagriCatik/Speech-AI-Lab/blob/main/notebooks/08_intent/01_llamacpp_manual.ipynb) — manual, local prerequisites required.

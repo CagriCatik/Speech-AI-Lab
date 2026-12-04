@@ -25,3 +25,13 @@ Install `python -m pip install -r requirements-notebooks.txt` and launch `jupyte
 | [Signal levels, crest factor and DC offset](08_audio_quality/05_levels_and_dc.ipynb) | Synthetic / CI |
 | [Controlled clipping benchmark](08_audio_quality/06_quality_benchmark.ipynb) | Synthetic / CI |
 | [Analyse a saved WAV recording](08_audio_quality/07_recording_diagnostics.ipynb) | Synthetic / CI |
+
+## Advanced local model experiments
+
+- [03 microphone manual](01_audio/03_microphone_manual.ipynb) — manual, local prerequisites required.
+- [03 silero comparison manual](03_vad/03_silero_comparison_manual.ipynb) — manual, local prerequisites required.
+- [03 model device matrix manual](04_stt/03_model_device_matrix_manual.ipynb) — manual, local prerequisites required.
+- [04 multilingual noise manual](04_stt/04_multilingual_noise_manual.ipynb) — manual, local prerequisites required.
+- [03 qwen3 inference manual](05_tts/03_qwen3_inference_manual.ipynb) — manual, local prerequisites required.
+- [04 moss backend comparison manual](05_tts/04_moss_backend_comparison_manual.ipynb) — manual, local prerequisites required.
+- [01 llamacpp manual](08_intent/01_llamacpp_manual.ipynb) — manual, local prerequisites required.
