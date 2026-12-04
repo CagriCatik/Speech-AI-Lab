@@ -1,0 +1,22 @@
+name: Kopru core
+on:
+  push:
+    paths: ['src/kopru/**', 'packs/**', 'tests/kopru/**', 'pyproject.toml', '.github/workflows/kopru.yml']
+  pull_request:
+    paths: ['src/kopru/**', 'packs/**', 'tests/kopru/**', 'pyproject.toml', '.github/workflows/kopru.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  core:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -e '.[dev]'
+      - run: pytest -q
+      - run: ruff check src/kopru tests/kopru
+      - run: mypy
+

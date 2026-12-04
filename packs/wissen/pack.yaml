@@ -1,0 +1,9 @@
+name: wissen
+language: de
+agents:
+  - name: wissen
+    url: http://127.0.0.1:9001
+    skills: [notizen]
+trusted_servers: []
+vocabulary: [notizen]
+

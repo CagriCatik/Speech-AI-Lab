@@ -1,0 +1,9 @@
+name: homelab
+language: en
+agents:
+  - name: homelab
+    url: http://127.0.0.1:9001
+    skills: [containers]
+trusted_servers: []
+vocabulary: [containers]
+

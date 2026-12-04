@@ -1,0 +1,9 @@
+name: werkbank
+language: tr
+agents:
+  - name: werkbank
+    url: http://127.0.0.1:9001
+    skills: [veri]
+trusted_servers: []
+vocabulary: [veri]
+
