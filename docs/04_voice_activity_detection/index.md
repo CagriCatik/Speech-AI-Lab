@@ -13,3 +13,7 @@ Compare RMS and Silero VAD using labelled speech intervals, false alarms, missed
 Add reproducible observations with input format, software/model revision, hardware, configuration and limitations. Distinguish measured results from hypotheses.
 
 Status: introductory notes; detailed tutorials and experiments pending.
+
+## Engineering references
+
+- [RMS, Silero and endpointing](endpointing.md)

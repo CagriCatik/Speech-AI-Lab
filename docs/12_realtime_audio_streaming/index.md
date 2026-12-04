@@ -13,3 +13,7 @@ Stress producer-consumer imbalance, dropped frames and reconnects.
 Add reproducible observations with input format, software/model revision, hardware, configuration and limitations. Distinguish measured results from hypotheses.
 
 Status: introductory notes; detailed tutorials and experiments pending.
+
+## Engineering references
+
+- [Audio streaming and latency](latency_and_buffers.md)

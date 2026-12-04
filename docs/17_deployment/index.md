@@ -13,3 +13,7 @@ Verify offline startup, missing-model diagnostics and clean shutdown.
 Add reproducible observations with input format, software/model revision, hardware, configuration and limitations. Distinguish measured results from hypotheses.
 
 Status: introductory notes; detailed tutorials and experiments pending.
+
+## Engineering references
+
+- [Local runtime configuration](local_runtime.md)

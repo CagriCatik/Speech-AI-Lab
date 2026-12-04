@@ -13,3 +13,7 @@ Publish per-language WER, CER, latency percentiles and resource use with configu
 Add reproducible observations with input format, software/model revision, hardware, configuration and limitations. Distinguish measured results from hypotheses.
 
 Status: introductory notes; detailed tutorials and experiments pending.
+
+## Engineering references
+
+- [Speech benchmark protocol](speech_benchmarks.md)

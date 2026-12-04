@@ -13,3 +13,7 @@ Test clipping, silence, stereo downmix and mismatched sample rates.
 Add reproducible observations with input format, software/model revision, hardware, configuration and limitations. Distinguish measured results from hypotheses.
 
 Status: introductory notes; detailed tutorials and experiments pending.
+
+## Engineering references
+
+- [Capture and preprocessing](capture_pipeline.md)

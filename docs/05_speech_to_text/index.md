@@ -13,3 +13,7 @@ Compare Whisper backends with fixed decoding settings and multilingual reference
 Add reproducible observations with input format, software/model revision, hardware, configuration and limitations. Distinguish measured results from hypotheses.
 
 Status: introductory notes; detailed tutorials and experiments pending.
+
+## Engineering references
+
+- [Whisper and faster-whisper](whisper_engineering.md)

@@ -13,3 +13,7 @@ Test malformed JSON, unknown intents, timeouts and unsupported fields.
 Add reproducible observations with input format, software/model revision, hardware, configuration and limitations. Distinguish measured results from hypotheses.
 
 Status: introductory notes; detailed tutorials and experiments pending.
+
+## Engineering references
+
+- [Structured local inference](structured_intents.md)

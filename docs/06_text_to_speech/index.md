@@ -13,3 +13,7 @@ Measure synthesis latency, first playable audio, real-time factor and listening 
 Add reproducible observations with input format, software/model revision, hardware, configuration and limitations. Distinguish measured results from hypotheses.
 
 Status: introductory notes; detailed tutorials and experiments pending.
+
+## Engineering references
+
+- [Local TTS model adapters](local_tts.md)

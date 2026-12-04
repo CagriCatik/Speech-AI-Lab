@@ -13,3 +13,7 @@ Simulate consecutive turns, interruption during playback, timeout and empty reco
 Add reproducible observations with input format, software/model revision, hardware, configuration and limitations. Distinguish measured results from hypotheses.
 
 Status: introductory notes; detailed tutorials and experiments pending.
+
+## Engineering references
+
+- [Local dialog runtime architecture](runtime_architecture.md)

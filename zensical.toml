@@ -1,26 +1,27 @@
 [project]
 site_name = "Speech AI Lab"
 site_description = "Speech AI engineering knowledge base"
+site_url = "https://cagricatik.github.io/Speech-AI-Lab/"
 repo_url = "https://github.com/CagriCatik/Speech-AI-Lab"
 nav = [
   {"Home" = "index.md"},
-  {"Audio Fundamentals" = "01_audio_fundamentals/index.md"},
-  {"Digital Signal Processing" = "02_digital_signal_processing/index.md"},
-  {"Audio Preprocessing" = "03_audio_preprocessing/index.md"},
-  {"Voice Activity Detection" = "04_voice_activity_detection/index.md"},
-  {"Speech to Text" = "05_speech_to_text/index.md"},
-  {"Text to Speech" = "06_text_to_speech/index.md"},
+  {"Audio Fundamentals" = [ {"Overview" = "01_audio_fundamentals/index.md"}, {"Audio contracts and device selection" = "01_audio_fundamentals/audio_contracts.md"} ]},
+  {"Digital Signal Processing" = [ {"Overview" = "02_digital_signal_processing/index.md"}, {"Signal diagnostics" = "02_digital_signal_processing/signal_diagnostics.md"} ]},
+  {"Audio Preprocessing" = [ {"Overview" = "03_audio_preprocessing/index.md"}, {"Capture and preprocessing" = "03_audio_preprocessing/capture_pipeline.md"} ]},
+  {"Voice Activity Detection" = [ {"Overview" = "04_voice_activity_detection/index.md"}, {"RMS, Silero and endpointing" = "04_voice_activity_detection/endpointing.md"} ]},
+  {"Speech to Text" = [ {"Overview" = "05_speech_to_text/index.md"}, {"Whisper and faster-whisper" = "05_speech_to_text/whisper_engineering.md"} ]},
+  {"Text to Speech" = [ {"Overview" = "06_text_to_speech/index.md"}, {"Local TTS model adapters" = "06_text_to_speech/local_tts.md"} ]},
   {"Speaker Recognition" = "07_speaker_recognition/index.md"},
   {"Natural Language Understanding" = "08_natural_language_understanding/index.md"},
-  {"LLM Integration" = "09_llm_integration/index.md"},
-  {"Spoken Language Understanding" = "10_spoken_language_understanding/index.md"},
-  {"Speech Dialog Systems" = "11_speech_dialog_systems/index.md"},
-  {"Real-time Audio Streaming" = "12_realtime_audio_streaming/index.md"},
+  {"LLM Integration" = [ {"Overview" = "09_llm_integration/index.md"}, {"Structured local inference" = "09_llm_integration/structured_intents.md"} ]},
+  {"Spoken Language Understanding" = [ {"Overview" = "10_spoken_language_understanding/index.md"}, {"Spoken intent pipeline" = "10_spoken_language_understanding/spoken_intent_pipeline.md"} ]},
+  {"Speech Dialog Systems" = [ {"Overview" = "11_speech_dialog_systems/index.md"}, {"Local dialog runtime architecture" = "11_speech_dialog_systems/runtime_architecture.md"} ]},
+  {"Real-time Audio Streaming" = [ {"Overview" = "12_realtime_audio_streaming/index.md"}, {"Audio streaming and latency" = "12_realtime_audio_streaming/latency_and_buffers.md"} ]},
   {"Model Optimization" = "13_model_optimization/index.md"},
   {"Hardware Acceleration" = "14_hardware_acceleration/index.md"},
-  {"Evaluation and Metrics" = "15_evaluation_and_metrics/index.md"},
-  {"Speech System Testing" = "16_speech_system_testing/index.md"},
-  {"Deployment" = "17_deployment/index.md"},
+  {"Evaluation and Metrics" = [ {"Overview" = "15_evaluation_and_metrics/index.md"}, {"Speech benchmark protocol" = "15_evaluation_and_metrics/speech_benchmarks.md"} ]},
+  {"Speech System Testing" = [ {"Overview" = "16_speech_system_testing/index.md"}, {"Speech regression testing" = "16_speech_system_testing/regression_harness.md"} ]},
+  {"Deployment" = [ {"Overview" = "17_deployment/index.md"}, {"Local runtime configuration" = "17_deployment/local_runtime.md"} ]},
   {"Applied Projects" = "18_applied_projects/index.md"},
   {"Roadmap" = "roadmap.md"},
 ]
