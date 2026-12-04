@@ -35,3 +35,19 @@ Install `python -m pip install -r requirements-notebooks.txt` and launch `jupyte
 - [03 qwen3 inference manual](05_tts/03_qwen3_inference_manual.ipynb) — manual, local prerequisites required.
 - [04 moss backend comparison manual](05_tts/04_moss_backend_comparison_manual.ipynb) — manual, local prerequisites required.
 - [01 llamacpp manual](08_intent/01_llamacpp_manual.ipynb) — manual, local prerequisites required.
+
+## Signal processing, evaluation and system experiments
+
+- [Mel filter banks and MFCC](02_dsp/03_mel_mfcc.ipynb) — synthetic CI experiment
+- [Butterworth filter design](02_dsp/04_filter_design.ipynb) — synthetic CI experiment
+- [Automatic gain control](02_dsp/05_agc.ipynb) — synthetic CI experiment
+- [Spectral gating](02_dsp/06_spectral_gating.ipynb) — synthetic CI experiment
+- [VAD threshold ROC and precision recall](03_vad/04_threshold_roc.ipynb) — synthetic CI experiment
+- [Streaming hypothesis commitment](04_stt/05_streaming_commit.ipynb) — synthetic CI experiment
+- [Whisper silence and noise hallucinations](04_stt/06_silence_hallucination_manual.ipynb) — manual model experiment
+- [Transform codec reconstruction baseline](05_tts/05_codec_reconstruction.ipynb) — synthetic CI experiment
+- [Intent and slot validation](08_intent/02_slot_validation.ipynb) — synthetic CI experiment
+- [Dialog fault injection](09_dialog/02_fault_injection.ipynb) — synthetic CI experiment
+- [Queue backpressure](07_streaming/03_queue_backpressure.ipynb) — synthetic CI experiment
+- [Speaker embedding decision thresholds](10_speaker/01_embedding_threshold.ipynb) — synthetic CI experiment
+- [Fine-tuning manifest audit](11_finetuning/01_dataset_audit.ipynb) — synthetic CI experiment

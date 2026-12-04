@@ -39,3 +39,19 @@ No measured model results are committed. Notebook outputs are deliberately clear
 - [03 qwen3 inference manual](https://github.com/CagriCatik/Speech-AI-Lab/blob/main/notebooks/05_tts/03_qwen3_inference_manual.ipynb) — manual, local prerequisites required.
 - [04 moss backend comparison manual](https://github.com/CagriCatik/Speech-AI-Lab/blob/main/notebooks/05_tts/04_moss_backend_comparison_manual.ipynb) — manual, local prerequisites required.
 - [01 llamacpp manual](https://github.com/CagriCatik/Speech-AI-Lab/blob/main/notebooks/08_intent/01_llamacpp_manual.ipynb) — manual, local prerequisites required.
+
+## Signal processing, evaluation and system experiments
+
+- [Mel filter banks and MFCC](https://github.com/CagriCatik/Speech-AI-Lab/blob/main/notebooks/02_dsp/03_mel_mfcc.ipynb) — synthetic CI experiment
+- [Butterworth filter design](https://github.com/CagriCatik/Speech-AI-Lab/blob/main/notebooks/02_dsp/04_filter_design.ipynb) — synthetic CI experiment
+- [Automatic gain control](https://github.com/CagriCatik/Speech-AI-Lab/blob/main/notebooks/02_dsp/05_agc.ipynb) — synthetic CI experiment
+- [Spectral gating](https://github.com/CagriCatik/Speech-AI-Lab/blob/main/notebooks/02_dsp/06_spectral_gating.ipynb) — synthetic CI experiment
+- [VAD threshold ROC and precision recall](https://github.com/CagriCatik/Speech-AI-Lab/blob/main/notebooks/03_vad/04_threshold_roc.ipynb) — synthetic CI experiment
+- [Streaming hypothesis commitment](https://github.com/CagriCatik/Speech-AI-Lab/blob/main/notebooks/04_stt/05_streaming_commit.ipynb) — synthetic CI experiment
+- [Whisper silence and noise hallucinations](https://github.com/CagriCatik/Speech-AI-Lab/blob/main/notebooks/04_stt/06_silence_hallucination_manual.ipynb) — manual model experiment
+- [Transform codec reconstruction baseline](https://github.com/CagriCatik/Speech-AI-Lab/blob/main/notebooks/05_tts/05_codec_reconstruction.ipynb) — synthetic CI experiment
+- [Intent and slot validation](https://github.com/CagriCatik/Speech-AI-Lab/blob/main/notebooks/08_intent/02_slot_validation.ipynb) — synthetic CI experiment
+- [Dialog fault injection](https://github.com/CagriCatik/Speech-AI-Lab/blob/main/notebooks/09_dialog/02_fault_injection.ipynb) — synthetic CI experiment
+- [Queue backpressure](https://github.com/CagriCatik/Speech-AI-Lab/blob/main/notebooks/07_streaming/03_queue_backpressure.ipynb) — synthetic CI experiment
+- [Speaker embedding decision thresholds](https://github.com/CagriCatik/Speech-AI-Lab/blob/main/notebooks/10_speaker/01_embedding_threshold.ipynb) — synthetic CI experiment
+- [Fine-tuning manifest audit](https://github.com/CagriCatik/Speech-AI-Lab/blob/main/notebooks/11_finetuning/01_dataset_audit.ipynb) — synthetic CI experiment
