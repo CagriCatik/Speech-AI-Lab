@@ -55,3 +55,19 @@ No measured model results are committed. Notebook outputs are deliberately clear
 - [Queue backpressure](https://github.com/CagriCatik/Speech-AI-Lab/blob/main/notebooks/07_streaming/03_queue_backpressure.ipynb) — synthetic CI experiment
 - [Speaker embedding decision thresholds](https://github.com/CagriCatik/Speech-AI-Lab/blob/main/notebooks/10_speaker/01_embedding_threshold.ipynb) — synthetic CI experiment
 - [Fine-tuning manifest audit](https://github.com/CagriCatik/Speech-AI-Lab/blob/main/notebooks/11_finetuning/01_dataset_audit.ipynb) — synthetic CI experiment
+
+## Advanced models and end-to-end systems
+
+- [Reference-conditioned Qwen3-TTS](https://github.com/CagriCatik/Speech-AI-Lab/blob/main/notebooks/05_tts/06_voice_conditioning_manual.ipynb) — manual / local prerequisites
+- [Neural codec reconstruction](https://github.com/CagriCatik/Speech-AI-Lab/blob/main/notebooks/05_tts/07_encodec_reconstruction_manual.ipynb) — manual / local prerequisites
+- [Real speaker embedding comparison](https://github.com/CagriCatik/Speech-AI-Lab/blob/main/notebooks/10_speaker/02_ecapa_manual.ipynb) — manual / local prerequisites
+- [TTS intelligibility proxy](https://github.com/CagriCatik/Speech-AI-Lab/blob/main/notebooks/06_evaluation/03_pronunciation_manual.ipynb) — manual / local prerequisites
+- [Checkpoint evaluation](https://github.com/CagriCatik/Speech-AI-Lab/blob/main/notebooks/11_finetuning/02_checkpoint_evaluation_manual.ipynb) — manual / local prerequisites
+- [German MOSS SFT preflight](https://github.com/CagriCatik/Speech-AI-Lab/blob/main/notebooks/11_finetuning/03_german_sft_plan_manual.ipynb) — manual / local prerequisites
+- [Rolling-window Whisper experiment](https://github.com/CagriCatik/Speech-AI-Lab/blob/main/notebooks/04_stt/07_rolling_asr_manual.ipynb) — manual / local prerequisites
+- [Constrained decoding with llama.cpp](https://github.com/CagriCatik/Speech-AI-Lab/blob/main/notebooks/08_intent/03_constrained_decoding_manual.ipynb) — manual / local prerequisites
+- [Barge-in state simulation](https://github.com/CagriCatik/Speech-AI-Lab/blob/main/notebooks/09_dialog/03_barge_in.ipynb) — synthetic CI
+- [Packet loss concealment baseline](https://github.com/CagriCatik/Speech-AI-Lab/blob/main/notebooks/07_streaming/04_packet_concealment.ipynb) — synthetic CI
+- [End-to-end dialog orchestration](https://github.com/CagriCatik/Speech-AI-Lab/blob/main/notebooks/12_system_tests/01_dialog_pipeline.ipynb) — synthetic CI
+- [Speech regression report](https://github.com/CagriCatik/Speech-AI-Lab/blob/main/notebooks/12_system_tests/02_regression_report.ipynb) — synthetic CI
+- [Acoustic loopback measurement](https://github.com/CagriCatik/Speech-AI-Lab/blob/main/notebooks/12_system_tests/03_acoustic_loopback_manual.ipynb) — manual / local prerequisites
