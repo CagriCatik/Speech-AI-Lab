@@ -17,3 +17,7 @@ Status: introductory notes; detailed tutorials and experiments pending.
 ## Engineering references
 
 - [Signal diagnostics](signal_diagnostics.md)
+
+## Architecture and fundamentals
+
+- [Mathematical foundations](mathematical_foundations.md)

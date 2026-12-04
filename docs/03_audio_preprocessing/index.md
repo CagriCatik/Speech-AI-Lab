@@ -17,3 +17,7 @@ Status: introductory notes; detailed tutorials and experiments pending.
 ## Engineering references
 
 - [Capture and preprocessing](capture_pipeline.md)
+
+## Architecture and fundamentals
+
+- [Acoustic echo cancellation](acoustic_echo.md)

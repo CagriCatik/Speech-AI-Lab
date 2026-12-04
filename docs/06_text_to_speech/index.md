@@ -22,3 +22,10 @@ Status: introductory notes; detailed tutorials and experiments pending.
 
 - [MOSS-TTS-Nano case study](moss_nano.md)
 - [Codec-based TTS fine-tuning](codec_finetuning.md)
+
+## Architecture and fundamentals
+
+- [Piper and lightweight neural TTS](piper.md)
+- [Qwen3-TTS and voice conditioning](qwen3_tts.md)
+- [Neural audio codecs and residual vector quantization](neural_audio_codecs.md)
+- [Waveform generation and vocoders](vocoders.md)

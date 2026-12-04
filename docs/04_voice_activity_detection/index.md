@@ -17,3 +17,7 @@ Status: introductory notes; detailed tutorials and experiments pending.
 ## Engineering references
 
 - [RMS, Silero and endpointing](endpointing.md)
+
+## Architecture and fundamentals
+
+- [Adaptive VAD calibration](adaptive_calibration.md)

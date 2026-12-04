@@ -21,3 +21,8 @@ Status: introductory notes; detailed tutorials and experiments pending.
 ## Additional studies
 
 - [ASR-assisted dataset preparation](dataset_transcription.md)
+
+## Architecture and fundamentals
+
+- [CTC, transducers and encoder-decoder ASR](asr_architectures.md)
+- [Whisper architecture and decoding](whisper_decoding.md)

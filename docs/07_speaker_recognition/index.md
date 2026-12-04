@@ -17,3 +17,7 @@ Status: introductory notes; detailed tutorials and experiments pending.
 ## Additional studies
 
 - [Speaker identity and diarisation](speaker_tasks.md)
+
+## Architecture and fundamentals
+
+- [Speaker embeddings and voice conditioning](voice_conditioning.md)

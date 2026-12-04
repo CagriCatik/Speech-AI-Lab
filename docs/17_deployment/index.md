@@ -21,3 +21,7 @@ Status: introductory notes; detailed tutorials and experiments pending.
 ## Additional studies
 
 - [Local TTS service architecture](tts_service.md)
+
+## Architecture and fundamentals
+
+- [Local and cloud speech deployment](cloud_local.md)

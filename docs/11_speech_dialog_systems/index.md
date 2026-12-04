@@ -17,3 +17,7 @@ Status: introductory notes; detailed tutorials and experiments pending.
 ## Engineering references
 
 - [Local dialog runtime architecture](runtime_architecture.md)
+
+## Architecture and fundamentals
+
+- [Cascaded and native speech-to-speech systems](speech_to_speech.md)
